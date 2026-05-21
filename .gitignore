@@ -1,0 +1,90 @@
+# .gitignore for Java/Maven projects
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# NetBeans
+/nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Git LFS attributes file
+.gitattributes
+
+# Database and build artifacts
+*.db
+*.sqlite
+*.bak
+
+# Product-Service artifacts (if any)
+/data/
+
+# Ignore target and build outputs in submodules as well
+**/target/
+
+# keep other user/local config out
+local.properties
+
+# Ignore Docker runtime and database files
+Inventory/docker/mysql/
+Inventory/docker/**/data/
+Product-Service/data/
+**/*.sock
+**/docker/**/mysql.sock
+
+# End of .gitignore

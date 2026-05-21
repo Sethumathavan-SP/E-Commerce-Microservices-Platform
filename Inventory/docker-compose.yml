@@ -1,0 +1,11 @@
+services:
+    mysql:
+        container_name : InventoryService
+        image : "mysql:8.3.0"
+        environment:
+            MYSQL_DATABASE : Inventory
+            MYSQL_ROOT_PASSWORD : 1234
+        ports:
+            - "3317:3306"
+        volumes:
+            - "./docker/mysql:/var/lib/mysql"
